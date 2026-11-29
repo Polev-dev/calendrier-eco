@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:8fb683cf9f139b31@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261123T090000Z
 DTEND:20261123T091500Z
 TRANSP:TRANSPARENT
@@ -21,7 +21,7 @@ DESCRIPTION:PMI manufacturier (flash) — impact faible\, prévision 52.7\
 END:VEVENT
 BEGIN:VEVENT
 UID:1a55e2c5507f8874@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261123T144500Z
 DTEND:20261123T150000Z
 TRANSP:TRANSPARENT
@@ -32,7 +32,7 @@ DESCRIPTION:PMI manufacturier (flash) — impact moyen\, prévision 54.5\,
 END:VEVENT
 BEGIN:VEVENT
 UID:a958a5412bb9ebd9@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261124T090000Z
 DTEND:20261124T091500Z
 TRANSP:TRANSPARENT
@@ -42,7 +42,7 @@ DESCRIPTION:Climat des affaires Ifo (Allemagne) — impact faible\, prévi
 END:VEVENT
 BEGIN:VEVENT
 UID:20339fd653c76399@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261124T150000Z
 DTEND:20261124T151500Z
 TRANSP:TRANSPARENT
@@ -52,7 +52,7 @@ DESCRIPTION:Confiance des consommateurs (Conference Board) — impact moye
 END:VEVENT
 BEGIN:VEVENT
 UID:806def5ddb6ed0f1@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 TRANSP:TRANSPARENT
@@ -67,7 +67,7 @@ DESCRIPTION:Commandes de biens durables (hors transport) (sur un mois) —
 END:VEVENT
 BEGIN:VEVENT
 UID:b8a2fb6c665d9454@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261126T123000Z
 DTEND:20261126T124500Z
 TRANSP:TRANSPARENT
@@ -76,7 +76,7 @@ DESCRIPTION:Minutes de la BCE — impact faible
 END:VEVENT
 BEGIN:VEVENT
 UID:66fc74a1ea8d797b@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 TRANSP:TRANSPARENT
@@ -85,7 +85,7 @@ DESCRIPTION:Jour férié US – Wall Street fermée — impact férié
 END:VEVENT
 BEGIN:VEVENT
 UID:c6e13cf9a920f251@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261127T074500Z
 DTEND:20261127T080000Z
 TRANSP:TRANSPARENT
@@ -94,65 +94,84 @@ DESCRIPTION:Inflation en France (provisoire) (sur un mois) — impact faib
  le\, prévision -0.2%\, précédent 0.4%
 END:VEVENT
 BEGIN:VEVENT
-UID:e771a168af7680e0@calendrier-eco
-DTSTAMP:20261128T141617Z
+UID:7f004e4c7e8d2492@calendrier-eco
+DTSTAMP:20261129T141913Z
+DTSTART:20261130T072900Z
+DTEND:20261130T074400Z
+TRANSP:TRANSPARENT
+SUMMARY:🇪🇺 Inflation en Allemagne (provisoire) (sur un mois)
+DESCRIPTION:Inflation en Allemagne (provisoire) (sur un mois) — impact m
+ oyen\, prévision -0.3%\, précédent -0.2%
+END:VEVENT
+BEGIN:VEVENT
+UID:fd6750d32540c0ac@calendrier-eco
+DTSTAMP:20261129T141913Z
 DTSTART:20261201T100000Z
 DTEND:20261201T101500Z
 TRANSP:TRANSPARENT
-SUMMARY:🇪🇺 Inflation zone euro (flash)
-DESCRIPTION:Inflation zone euro (flash) — date prévue\, source : Eurost
- at (calendrier officiel). Confirmée et complétée (prévision\, précéd
- ent) la semaine de la publication.
+SUMMARY:🇪🇺 Inflation zone euro (flash) · Inflation sous-jacente zon
+ e euro (flash)
+DESCRIPTION:Inflation zone euro (flash) (sur un an) — impact moyen\, pr
+ évision 3.8%\, précédent 4.0%\nInflation sous-jacente zone euro (flash)
+  (sur un an) — impact moyen\, prévision 2.6%\, précédent 2.5%
 END:VEVENT
 BEGIN:VEVENT
-UID:01778650b90647d3@calendrier-eco
-DTSTAMP:20261128T141617Z
+UID:dc376a59642d5c20@calendrier-eco
+DTSTAMP:20261129T141913Z
 DTSTART:20261201T150000Z
 DTEND:20261201T151500Z
 TRANSP:TRANSPARENT
 SUMMARY:🇺🇸 ISM manufacturier · Offres d'emploi JOLTS
-DESCRIPTION:ISM manufacturier — date prévue\, source : calendrier offic
- iel (via ThriveInMarkets). Confirmée et complétée (prévision\, précé
- dent) la semaine de la publication.\nOffres d'emploi JOLTS — date prévu
- e\, source : aperçu de la semaine (ThriveInMarkets). Confirmée et compl
- étée (prévision\, précédent) la semaine de la publication.
+DESCRIPTION:ISM manufacturier — impact moyen\, prévision 55.2\, précé
+ dent 55.5\nOffres d'emploi JOLTS — impact moyen\, prévision 7.49M\, pr
+ écédent 7.52M
 END:VEVENT
 BEGIN:VEVENT
-UID:6b0b8dddd601c22f@calendrier-eco
-DTSTAMP:20261128T141617Z
+UID:71ca8767ff975e11@calendrier-eco
+DTSTAMP:20261129T141913Z
 DTSTART:20261202T131500Z
 DTEND:20261202T133000Z
 TRANSP:TRANSPARENT
 SUMMARY:🇺🇸 Emploi privé ADP
-DESCRIPTION:Emploi privé ADP — date prévue\, source : aperçu de la se
- maine (ThriveInMarkets). Confirmée et complétée (prévision\, précéde
- nt) la semaine de la publication.
+DESCRIPTION:Emploi privé ADP — impact faible\, prévision 80K\, précé
+ dent 86K
 END:VEVENT
 BEGIN:VEVENT
-UID:c76d4f26c5909b64@calendrier-eco
-DTSTAMP:20261128T141617Z
+UID:37a64b02bc96ad5e@calendrier-eco
+DTSTAMP:20261129T141913Z
 DTSTART:20261203T150000Z
 DTEND:20261203T151500Z
 TRANSP:TRANSPARENT
 SUMMARY:🇺🇸 ISM services
-DESCRIPTION:ISM services — date prévue\, source : calendrier officiel (
- via ThriveInMarkets). Confirmée et complétée (prévision\, précédent)
-  la semaine de la publication.
+DESCRIPTION:ISM services — impact moyen\, prévision 54.6\, précédent 
+ 54.5
 END:VEVENT
 BEGIN:VEVENT
-UID:4691b308478631c3@calendrier-eco
-DTSTAMP:20261128T141617Z
+UID:bd5a00228c76bf38@calendrier-eco
+DTSTAMP:20261129T141913Z
 DTSTART:20261204T133000Z
 DTEND:20261204T134500Z
 TRANSP:TRANSPARENT
-SUMMARY:🇺🇸 Emploi américain (NFP) · Taux de chômage
-DESCRIPTION:Emploi américain (NFP) · Taux de chômage — date prévue\,
-  source : calendrier officiel (via ThriveInMarkets). Confirmée et complé
- tée (prévision\, précédent) la semaine de la publication.
+SUMMARY:🇺🇸 Salaire horaire moyen · Emploi américain (NFP) · Taux 
+ de chômage
+DESCRIPTION:Salaire horaire moyen (sur un mois) — impact fort\, prévisi
+ on 0.3%\, précédent 0.4%\nEmploi américain (NFP) — impact fort\, pré
+ vision 92K\, précédent 165K\nTaux de chômage — impact fort\, prévisi
+ on 4.1%\, précédent 4.1%
+END:VEVENT
+BEGIN:VEVENT
+UID:f6481a48cc1ecfa3@calendrier-eco
+DTSTAMP:20261129T141913Z
+DTSTART:20261204T150000Z
+DTEND:20261204T151500Z
+TRANSP:TRANSPARENT
+SUMMARY:🇺🇸 Moral des ménages Michigan
+DESCRIPTION:Moral des ménages Michigan — impact moyen\, prévision 53.1
+ \, précédent 51.0
 END:VEVENT
 BEGIN:VEVENT
 UID:415dcb22c7253bb6@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261209T190000Z
 DTEND:20261209T191500Z
 TRANSP:TRANSPARENT
@@ -163,7 +182,7 @@ DESCRIPTION:Décision de taux de la Fed — date prévue\, source : calend
 END:VEVENT
 BEGIN:VEVENT
 UID:8142cd348e69aa62@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261210T133000Z
 DTEND:20261210T134500Z
 TRANSP:TRANSPARENT
@@ -174,7 +193,7 @@ DESCRIPTION:Inflation (CPI) — date prévue\, source : calendrier officie
 END:VEVENT
 BEGIN:VEVENT
 UID:cf8b2ee16a92d771@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261215T133000Z
 DTEND:20261215T134500Z
 TRANSP:TRANSPARENT
@@ -185,7 +204,7 @@ DESCRIPTION:Prix à la production — date prévue\, source : calendrier o
 END:VEVENT
 BEGIN:VEVENT
 UID:bcd93b6304fc162d@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261216T133000Z
 DTEND:20261216T134500Z
 TRANSP:TRANSPARENT
@@ -196,7 +215,7 @@ DESCRIPTION:Ventes au détail — date prévue\, source : calendrier offic
 END:VEVENT
 BEGIN:VEVENT
 UID:a4d7f64e45cdccdc@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261217T131500Z
 DTEND:20261217T133000Z
 TRANSP:TRANSPARENT
@@ -207,7 +226,7 @@ DESCRIPTION:Décision de taux de la BCE — date prévue\, source : BCE (c
 END:VEVENT
 BEGIN:VEVENT
 UID:ca17ac8e2bb72d63@calendrier-eco
-DTSTAMP:20261128T141617Z
+DTSTAMP:20261129T141913Z
 DTSTART:20261223T133000Z
 DTEND:20261223T134500Z
 TRANSP:TRANSPARENT

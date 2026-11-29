@@ -23,6 +23,30 @@
   "previous": "56.0",
   "title": "Flash Manufacturing PMI"
  },
+ "2f89a3e53829c8b9@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-12-01T05:00:00-05:00",
+  "forecast": "2.6%",
+  "impact": "Medium",
+  "previous": "2.5%",
+  "title": "Core CPI Flash Estimate y/y"
+ },
+ "337b3ed70c66e6fa@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "forecast": "92K",
+  "impact": "High",
+  "previous": "165K",
+  "title": "Non-Farm Employment Change"
+ },
+ "37a64b02bc96ad5e@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-03T10:00:00-05:00",
+  "forecast": "54.6",
+  "impact": "Medium",
+  "previous": "54.5",
+  "title": "ISM Services PMI"
+ },
  "3a25571a98ee7037@calendrier-eco": {
   "country": "EUR",
   "date": "2026-11-23T04:00:00-05:00",
@@ -38,6 +62,54 @@
   "impact": "Holiday",
   "previous": "",
   "title": "Bank Holiday"
+ },
+ "71ca8767ff975e11@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-02T08:15:00-05:00",
+  "forecast": "80K",
+  "impact": "Low",
+  "previous": "86K",
+  "title": "ADP Non-Farm Employment Change"
+ },
+ "786fa356077a3729@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "forecast": "4.1%",
+  "impact": "High",
+  "previous": "4.1%",
+  "title": "Unemployment Rate"
+ },
+ "7f004e4c7e8d2492@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-11-30T02:29:00-05:00",
+  "forecast": "-0.3%",
+  "impact": "Medium",
+  "previous": "-0.2%",
+  "title": "German Prelim CPI m/m"
+ },
+ "93900520c5c61651@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-01T10:00:00-05:00",
+  "forecast": "55.2",
+  "impact": "Medium",
+  "previous": "55.5",
+  "title": "ISM Manufacturing PMI"
+ },
+ "a21ea861587ec648@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "forecast": "0.3%",
+  "impact": "High",
+  "previous": "0.4%",
+  "title": "Average Hourly Earnings m/m"
+ },
+ "a7a7bc0dd842b5c6@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-01T10:00:00-05:00",
+  "forecast": "7.49M",
+  "impact": "Medium",
+  "previous": "7.52M",
+  "title": "JOLTS Job Openings"
  },
  "a958a5412bb9ebd9@calendrier-eco": {
   "country": "EUR",
@@ -95,6 +167,14 @@
   "previous": "0.3%",
   "title": "Core PCE Price Index m/m"
  },
+ "f33f1451095871e4@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-12-01T05:00:00-05:00",
+  "forecast": "3.8%",
+  "impact": "Medium",
+  "previous": "4.0%",
+  "title": "CPI Flash Estimate y/y"
+ },
  "f3b32f4bdac88d86@calendrier-eco": {
   "country": "EUR",
   "date": "2026-11-23T04:00:00-05:00",
@@ -102,5 +182,13 @@
   "impact": "Low",
   "previous": "51.7",
   "title": "Flash Services PMI"
+ },
+ "f6481a48cc1ecfa3@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-04T10:00:00-05:00",
+  "forecast": "53.1",
+  "impact": "Medium",
+  "previous": "51.0",
+  "title": "Prelim UoM Consumer Sentiment"
  }
 }
