@@ -7,6 +7,14 @@
   "previous": "1.8%",
   "title": "Durable Goods Orders m/m"
  },
+ "18b5761ca5a73d86@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "forecast": "0.2%",
+  "impact": "High",
+  "previous": "0.3%",
+  "title": "Core CPI m/m"
+ },
  "20339fd653c76399@calendrier-eco": {
   "country": "USD",
   "date": "2026-11-24T10:00:00-05:00",
@@ -22,6 +30,14 @@
   "impact": "Medium",
   "previous": "56.0",
   "title": "Flash Manufacturing PMI"
+ },
+ "2c86bb774b080a11@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-09T14:00:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "FOMC Economic Projections"
  },
  "2f89a3e53829c8b9@calendrier-eco": {
   "country": "EUR",
@@ -55,6 +71,14 @@
   "previous": "52.4",
   "title": "Flash Manufacturing PMI"
  },
+ "617a8ec2e2c2f893@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-09T14:30:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "FOMC Press Conference"
+ },
  "66fc74a1ea8d797b@calendrier-eco": {
   "country": "USD",
   "date": "2026-11-26T08:00:00-05:00",
@@ -79,6 +103,14 @@
   "previous": "4.1%",
   "title": "Unemployment Rate"
  },
+ "7a3c99764450c47f@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-12-07T08:30:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "ECB President-Designate Hernandez de Cos Speaks"
+ },
  "7f004e4c7e8d2492@calendrier-eco": {
   "country": "EUR",
   "date": "2026-11-30T02:29:00-05:00",
@@ -94,6 +126,14 @@
   "impact": "Medium",
   "previous": "55.5",
   "title": "ISM Manufacturing PMI"
+ },
+ "99c94f91ae71e203@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "forecast": "-0.1%",
+  "impact": "High",
+  "previous": "0.4%",
+  "title": "CPI m/m"
  },
  "a21ea861587ec648@calendrier-eco": {
   "country": "USD",
@@ -143,6 +183,14 @@
   "previous": "0.4%",
   "title": "French Prelim CPI m/m"
  },
+ "c810ddec7cf8e0e2@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-09T14:00:00-05:00",
+  "forecast": "4.25%",
+  "impact": "High",
+  "previous": "4.00%",
+  "title": "Federal Funds Rate"
+ },
  "d40fb243230c2003@calendrier-eco": {
   "country": "USD",
   "date": "2026-11-23T09:45:00-05:00",
@@ -158,6 +206,14 @@
   "impact": "Low",
   "previous": "0.5%",
   "title": "Core Durable Goods Orders m/m"
+ },
+ "e8cd9267fe9b2a30@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-09T14:00:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "FOMC Statement"
  },
  "e90a6f140871c143@calendrier-eco": {
   "country": "USD",
