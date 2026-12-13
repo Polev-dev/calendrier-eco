@@ -1,4 +1,12 @@
 {
+ "037ea6c2486a7684@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-12-17T08:45:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "ECB Press Conference"
+ },
  "0edd204cb66d24b2@calendrier-eco": {
   "country": "USD",
   "date": "2026-11-25T08:30:00-05:00",
@@ -6,6 +14,14 @@
   "impact": "Low",
   "previous": "1.8%",
   "title": "Durable Goods Orders m/m"
+ },
+ "1570a292a2baccf4@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-16T09:45:00-05:00",
+  "forecast": "54.4",
+  "impact": "Low",
+  "previous": "54.7",
+  "title": "Flash Services PMI"
  },
  "18b5761ca5a73d86@calendrier-eco": {
   "country": "USD",
@@ -71,6 +87,14 @@
   "previous": "52.4",
   "title": "Flash Manufacturing PMI"
  },
+ "401197a8ef7781f9@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-12-17T04:00:00-05:00",
+  "forecast": "90.7",
+  "impact": "Low",
+  "previous": "90.6",
+  "title": "German ifo Business Climate"
+ },
  "617a8ec2e2c2f893@calendrier-eco": {
   "country": "USD",
   "date": "2026-12-09T14:30:00-05:00",
@@ -94,6 +118,14 @@
   "impact": "Low",
   "previous": "86K",
   "title": "ADP Non-Farm Employment Change"
+ },
+ "7251f508d6722ebd@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-12-16T04:00:00-05:00",
+  "forecast": "51.6",
+  "impact": "Low",
+  "previous": "51.2",
+  "title": "Flash Services PMI"
  },
  "786fa356077a3729@calendrier-eco": {
   "country": "USD",
@@ -119,6 +151,30 @@
   "previous": "-0.2%",
   "title": "German Prelim CPI m/m"
  },
+ "8029f95e0d9bb706@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-15T08:30:00-05:00",
+  "forecast": "-0.2%",
+  "impact": "High",
+  "previous": "0.3%",
+  "title": "PPI m/m"
+ },
+ "87f220075438a5cd@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-12-17T08:15:00-05:00",
+  "forecast": "2.90%",
+  "impact": "High",
+  "previous": "2.65%",
+  "title": "Main Refinancing Rate"
+ },
+ "909455b89fc24a58@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-12-16T04:00:00-05:00",
+  "forecast": "52.9",
+  "impact": "Low",
+  "previous": "52.9",
+  "title": "Flash Manufacturing PMI"
+ },
  "93900520c5c61651@calendrier-eco": {
   "country": "USD",
   "date": "2026-12-01T10:00:00-05:00",
@@ -126,6 +182,14 @@
   "impact": "Medium",
   "previous": "55.5",
   "title": "ISM Manufacturing PMI"
+ },
+ "952ab31ff59082e2@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-15T08:30:00-05:00",
+  "forecast": "0.2%",
+  "impact": "High",
+  "previous": "0.3%",
+  "title": "Core PPI m/m"
  },
  "99c94f91ae71e203@calendrier-eco": {
   "country": "USD",
@@ -175,6 +239,22 @@
   "previous": "",
   "title": "ECB Monetary Policy Meeting Accounts"
  },
+ "c25468f3e8ab2c88@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-16T08:30:00-05:00",
+  "forecast": "-0.1%",
+  "impact": "High",
+  "previous": "0.6%",
+  "title": "Core Retail Sales m/m"
+ },
+ "c26907b666c4a92c@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-16T09:45:00-05:00",
+  "forecast": "54.0",
+  "impact": "Low",
+  "previous": "54.5",
+  "title": "Flash Manufacturing PMI"
+ },
  "c6e13cf9a920f251@calendrier-eco": {
   "country": "EUR",
   "date": "2026-11-27T02:45:00-05:00",
@@ -190,6 +270,22 @@
   "impact": "High",
   "previous": "4.00%",
   "title": "Federal Funds Rate"
+ },
+ "c92a13bf342a025c@calendrier-eco": {
+  "country": "EUR",
+  "date": "2026-12-17T08:15:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "Monetary Policy Statement"
+ },
+ "c9b176589aaeba3f@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-16T08:30:00-05:00",
+  "forecast": "0.0%",
+  "impact": "High",
+  "previous": "0.2%",
+  "title": "Retail Sales m/m"
  },
  "d40fb243230c2003@calendrier-eco": {
   "country": "USD",
