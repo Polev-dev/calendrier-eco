@@ -239,6 +239,14 @@
   "previous": "0.4%",
   "title": "Average Hourly Earnings m/m"
  },
+ "a779e00e53dd5511@calendrier-eco": {
+  "country": "USD",
+  "date": "2027-01-01T08:00:00-05:00",
+  "forecast": "",
+  "impact": "Holiday",
+  "previous": "",
+  "title": "Bank Holiday"
+ },
  "a7a7bc0dd842b5c6@calendrier-eco": {
   "country": "USD",
   "date": "2026-12-01T10:00:00-05:00",
@@ -270,6 +278,14 @@
   "impact": "High",
   "previous": "4.3%",
   "title": "Final GDP q/q"
+ },
+ "b434a344d81fc4fc@calendrier-eco": {
+  "country": "USD",
+  "date": "2026-12-30T14:00:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "FOMC Meeting Minutes"
  },
  "b8a2fb6c665d9454@calendrier-eco": {
   "country": "EUR",
